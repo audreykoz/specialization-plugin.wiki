@@ -3,4 +3,4 @@ If you need to debug the plugin, a logger is available, but disabled by default.
 
 Log files will be generated as "SpecializationPluginn.log" by default in your home directory, but you may change this if you prefer.
 
-![debug](../sources/help/html/debug.png) 
+![debug](/sources/help/html/debug.png) 
