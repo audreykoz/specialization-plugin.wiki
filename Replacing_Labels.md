@@ -6,4 +6,4 @@ Chaining together label variables can be useful, such as ${name}${documentation}
  If you would like to change the spacing and location of the label, use \n, \t, or spaces to do so in between property values.
  Additionally, you can display other property values by using ${property:YOUR_PROPERTY}, with YOUR_PROPERTY being another existing property for that element. It is possible to replace labels and icons for relationships, and this is treated the same way as setting element properties. 
 
-![proof of concept](../sources/help/html/replaceLabelPropertiesWithVariables.png)
+![proof of concept](https://github.com/audreykoz/specialization-plugin/blob/master/sources/help/html/replaceLabelPropertiesWithVariables.png)
