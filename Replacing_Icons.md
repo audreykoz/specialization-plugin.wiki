@@ -17,3 +17,4 @@ Note: Transparent colors are supported when they are specified in the image file
 
 Additionally, you can replace an icon for an element inside a view by selecting the view, then selecting the element. A selection menu should appear called "Replace Icon"
 
+![icon_menu](https://github.com/audreykoz/specialization-plugin/blob/master/sources/help/html/replaceiconmenu.png)
