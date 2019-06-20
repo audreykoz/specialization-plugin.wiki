@@ -14,3 +14,6 @@ You can change an icon's size using a property called "**_icon size_**" with "wi
 You may change the icon location using a property called "**_icon location_**" with "x , y" format or "center" value to center the image in the element's rectangle
 
 Note: Transparent colors are supported when they are specified in the image file.
+
+Additionally, you can replace an icon for an element inside a view by selecting the view, then selecting the element. A selection menu should appear called "Replace Icon"
+
