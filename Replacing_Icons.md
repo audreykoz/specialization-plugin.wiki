@@ -10,7 +10,7 @@ The following file types are supported:
 * GIF
 * BMP
 
-You can change an icon's size using a property called "icon size" with "width x height" format or "auto" value to fit to the element's rectangle.
-You may change the "icon location" using a property called **_icon location_** with "x , y" format or "center" value to center the image in the element's rectangle
+You can change an icon's size using a property called "**_icon size_**" with "width x height" format or "auto" value to fit to the element's rectangle.
+You may change the icon location using a property called "**_icon location_**" with "x , y" format or "center" value to center the image in the element's rectangle
 
 Note: Transparent colors are supported when they are specified in the image file.
